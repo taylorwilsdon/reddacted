@@ -10,9 +10,9 @@
 ![PyPI - Version](https://img.shields.io/pypi/v/reddacted)
 [![PyPI Downloads](https://static.pepy.tech/badge/reddacted)](https://pepy.tech/projects/reddacted)
 
-<p><i>Local LLM powered, highly performant privacy analysis leveraging AI, sentiment analysis & PII detection<br>to provide insights into your true privacy with bulk remediation</i></p>
+<p>Local LLM powered, highly performant privacy analysis leveraging AI, sentiment analysis & PII detection<br>to provide insights into your true privacy with bulk remediation</p>
 
-<p><i>For aging engineers who want to protect their future political careers</i> 🏛️</p>
+<p><i>For aging engineers who want to protect their future political careers</i></p>
 
 </div>
 
